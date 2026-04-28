@@ -1,0 +1,140 @@
+{
+  "config": {
+    "keywords": [
+      "Traditional Chinese Medicine",
+      "TCM game"
+    ],
+    "app_limit": 1,
+    "reviews_per_app": 3,
+    "language": "english",
+    "review_filter": "all"
+  },
+  "apps_collected": 1,
+  "reviews_collected": 2,
+  "keywords_summary": [
+    {
+      "keyword": "Traditional Chinese Medicine",
+      "apps_collected": 1,
+      "reviews_collected": 3
+    },
+    {
+      "keyword": "TCM game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    }
+  ],
+  "review_summary": {
+    "review_count": 2,
+    "positive_rate": 1.0,
+    "top_keywords": [
+      {
+        "keyword": "chinese",
+        "count": 9
+      },
+      {
+        "keyword": "traditional",
+        "count": 8
+      },
+      {
+        "keyword": "than",
+        "count": 7
+      },
+      {
+        "keyword": "players",
+        "count": 7
+      },
+      {
+        "keyword": "medicine",
+        "count": 6
+      },
+      {
+        "keyword": "experience",
+        "count": 6
+      },
+      {
+        "keyword": "rather",
+        "count": 5
+      },
+      {
+        "keyword": "feel",
+        "count": 5
+      },
+      {
+        "keyword": "those",
+        "count": 5
+      },
+      {
+        "keyword": "gameplay",
+        "count": 4
+      },
+      {
+        "keyword": "diagnosis",
+        "count": 4
+      },
+      {
+        "keyword": "information",
+        "count": 4
+      },
+      {
+        "keyword": "concepts",
+        "count": 4
+      },
+      {
+        "keyword": "can",
+        "count": 4
+      },
+      {
+        "keyword": "may",
+        "count": 4
+      },
+      {
+        "keyword": "who",
+        "count": 4
+      },
+      {
+        "keyword": "simulator",
+        "count": 3
+      },
+      {
+        "keyword": "learning",
+        "count": 3
+      },
+      {
+        "keyword": "sense",
+        "count": 3
+      },
+      {
+        "keyword": "visual",
+        "count": 3
+      }
+    ],
+    "sentiment_distribution": [
+      {
+        "sentiment": "positive",
+        "count": 2
+      }
+    ],
+    "topic_distribution": [
+      {
+        "topic": "culture_authenticity",
+        "count": 2
+      },
+      {
+        "topic": "gameplay_design",
+        "count": 1
+      },
+      {
+        "topic": "visual_audio",
+        "count": 1
+      },
+      {
+        "topic": "localization_language",
+        "count": 1
+      },
+      {
+        "topic": "learning_education",
+        "count": 1
+      }
+    ]
+  }
+}

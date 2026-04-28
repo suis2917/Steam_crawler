@@ -1,0 +1,64 @@
+{
+  "config": {
+    "keywords": [
+      "k1",
+      "k2"
+    ],
+    "app_limit": 5,
+    "reviews_per_app": 50,
+    "language": "english",
+    "review_filter": "all"
+  },
+  "apps_collected": 1,
+  "reviews_collected": 1,
+  "keywords_summary": [
+    {
+      "keyword": "k1",
+      "apps_collected": 1,
+      "reviews_collected": 1,
+      "status": "completed"
+    },
+    {
+      "keyword": "k2",
+      "apps_collected": 0,
+      "reviews_collected": 0,
+      "status": "interrupted"
+    }
+  ],
+  "review_summary": {
+    "review_count": 1,
+    "positive_rate": 1.0,
+    "top_keywords": [
+      {
+        "keyword": "great",
+        "count": 1
+      },
+      {
+        "keyword": "authentic",
+        "count": 1
+      },
+      {
+        "keyword": "learning",
+        "count": 1
+      }
+    ],
+    "sentiment_distribution": [
+      {
+        "sentiment": "positive",
+        "count": 1
+      }
+    ],
+    "topic_distribution": [
+      {
+        "topic": "culture_authenticity",
+        "count": 1
+      },
+      {
+        "topic": "learning_education",
+        "count": 1
+      }
+    ]
+  },
+  "status": "interrupted",
+  "interrupted_keyword": "k2"
+}

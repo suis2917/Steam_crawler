@@ -1,0 +1,51 @@
+keyword,category,priority,notes
+Traditional Chinese Medicine,core,high,核心中医药词
+TCM game,core,high,核心缩写词
+Chinese medicine game,core,high,直接相关表达
+herbal medicine game,core,high,草药医学
+herb game,core,medium,草药题材
+herbal game,core,medium,草药玩法
+apothecary game,core,high,药铺题材
+healing game,core,medium,治疗题材
+doctor simulator,core,medium,医生模拟
+medical simulator,core,medium,医疗模拟
+diagnosis game,core,medium,诊断玩法
+clinic simulator,core,medium,诊所模拟
+pharmacy simulator,core,medium,药房模拟
+potion making game,adjacent,medium,制药炼药
+alchemy game,adjacent,medium,炼金玩法
+crafting herbs,adjacent,medium,草药合成
+herb crafting game,adjacent,medium,草药制作
+healer simulator,adjacent,medium,治疗者身份
+ancient medicine game,adjacent,medium,古代医学
+oriental medicine game,adjacent,medium,东方医学
+Chinese culture game,culture,high,中国文化游戏
+traditional Chinese culture game,culture,high,传统文化游戏
+ancient China game,culture,high,古代中国题材
+historical China game,culture,high,历史中国题材
+Chinese fantasy game,culture,high,国风幻想题材
+Chinese mythology game,culture,high,中国神话
+eastern culture game,culture,medium,东方文化表达
+Asian culture game,culture,medium,亚洲文化
+folk culture game,culture,medium,民俗文化
+historical authenticity game,culture,medium,历史真实感
+authentic Chinese culture,culture,medium,文化还原
+cultural representation game,culture,medium,文化再现
+educational game,analysis,medium,教育属性
+learning game,analysis,medium,学习型游戏
+educational simulator,analysis,medium,教育模拟
+learning simulator,analysis,medium,学习模拟
+knowledge game,analysis,low,知识型游戏
+story rich cultural game,analysis,medium,文化叙事
+immersive cultural game,analysis,medium,沉浸式文化
+relaxing simulator,analysis,low,休闲模拟
+localization Chinese game,localization,medium,本地化相关
+Chinese language support,localization,medium,中文支持
+English localization game,localization,medium,英文本地化
+translation quality game,localization,medium,翻译质量
+language support game,localization,medium,语言支持
+authentic history game,localization,low,真实历史体验
+traditional healing game,adjacent,medium,传统治疗
+medicine culture game,core,medium,医药文化
+traditional remedy game,adjacent,medium,传统疗法
+diagnosis simulator,core,medium,诊断模拟

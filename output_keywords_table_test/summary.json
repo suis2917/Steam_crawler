@@ -1,0 +1,436 @@
+{
+  "config": {
+    "keywords": [
+      "Traditional Chinese Medicine",
+      "TCM game",
+      "Chinese medicine game",
+      "herbal medicine game",
+      "herb game",
+      "herbal game",
+      "apothecary game",
+      "healing game",
+      "doctor simulator",
+      "medical simulator",
+      "diagnosis game",
+      "clinic simulator",
+      "pharmacy simulator",
+      "potion making game",
+      "alchemy game",
+      "crafting herbs",
+      "herb crafting game",
+      "healer simulator",
+      "ancient medicine game",
+      "oriental medicine game",
+      "Chinese culture game",
+      "traditional Chinese culture game",
+      "ancient China game",
+      "historical China game",
+      "Chinese fantasy game",
+      "Chinese mythology game",
+      "eastern culture game",
+      "Asian culture game",
+      "folk culture game",
+      "historical authenticity game",
+      "authentic Chinese culture",
+      "cultural representation game",
+      "educational game",
+      "learning game",
+      "educational simulator",
+      "learning simulator",
+      "knowledge game",
+      "story rich cultural game",
+      "immersive cultural game",
+      "relaxing simulator",
+      "localization Chinese game",
+      "Chinese language support",
+      "English localization game",
+      "translation quality game",
+      "language support game",
+      "authentic history game",
+      "traditional healing game",
+      "medicine culture game",
+      "traditional remedy game",
+      "diagnosis simulator"
+    ],
+    "app_limit": 1,
+    "reviews_per_app": 1,
+    "language": "english",
+    "review_filter": "all"
+  },
+  "apps_collected": 9,
+  "reviews_collected": 7,
+  "keywords_summary": [
+    {
+      "keyword": "Traditional Chinese Medicine",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "TCM game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Chinese medicine game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "herbal medicine game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "herb game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "herbal game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "apothecary game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "healing game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "doctor simulator",
+      "apps_collected": 1,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "medical simulator",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "diagnosis game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "clinic simulator",
+      "apps_collected": 1,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "pharmacy simulator",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "potion making game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "alchemy game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "crafting herbs",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "herb crafting game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "healer simulator",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "ancient medicine game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "oriental medicine game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Chinese culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "traditional Chinese culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "ancient China game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "historical China game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Chinese fantasy game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Chinese mythology game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "eastern culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Asian culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "folk culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "historical authenticity game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "authentic Chinese culture",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "cultural representation game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "educational game",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "learning game",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "educational simulator",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "learning simulator",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "knowledge game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "story rich cultural game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "immersive cultural game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "relaxing simulator",
+      "apps_collected": 1,
+      "reviews_collected": 1
+    },
+    {
+      "keyword": "localization Chinese game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "Chinese language support",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "English localization game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "translation quality game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "language support game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "authentic history game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "traditional healing game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "medicine culture game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "traditional remedy game",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    },
+    {
+      "keyword": "diagnosis simulator",
+      "apps_collected": 0,
+      "reviews_collected": 0
+    }
+  ],
+  "review_summary": {
+    "review_count": 7,
+    "positive_rate": 0.7143,
+    "top_keywords": [
+      {
+        "keyword": "can",
+        "count": 15
+      },
+      {
+        "keyword": "words",
+        "count": 13
+      },
+      {
+        "keyword": "more",
+        "count": 10
+      },
+      {
+        "keyword": "than",
+        "count": 9
+      },
+      {
+        "keyword": "some",
+        "count": 8
+      },
+      {
+        "keyword": "chinese",
+        "count": 8
+      },
+      {
+        "keyword": "like",
+        "count": 7
+      },
+      {
+        "keyword": "even",
+        "count": 7
+      },
+      {
+        "keyword": "traditional",
+        "count": 7
+      },
+      {
+        "keyword": "players",
+        "count": 7
+      },
+      {
+        "keyword": "language",
+        "count": 6
+      },
+      {
+        "keyword": "where",
+        "count": 6
+      },
+      {
+        "keyword": "word",
+        "count": 6
+      },
+      {
+        "keyword": "each",
+        "count": 6
+      },
+      {
+        "keyword": "different",
+        "count": 6
+      },
+      {
+        "keyword": "those",
+        "count": 6
+      },
+      {
+        "keyword": "children",
+        "count": 6
+      },
+      {
+        "keyword": "medicine",
+        "count": 6
+      },
+      {
+        "keyword": "experience",
+        "count": 6
+      },
+      {
+        "keyword": "learning",
+        "count": 5
+      }
+    ],
+    "sentiment_distribution": [
+      {
+        "sentiment": "positive",
+        "count": 6
+      },
+      {
+        "sentiment": "negative",
+        "count": 1
+      }
+    ],
+    "topic_distribution": [
+      {
+        "topic": "gameplay_design",
+        "count": 5
+      },
+      {
+        "topic": "localization_language",
+        "count": 3
+      },
+      {
+        "topic": "learning_education",
+        "count": 3
+      },
+      {
+        "topic": "visual_audio",
+        "count": 3
+      },
+      {
+        "topic": "other",
+        "count": 2
+      },
+      {
+        "topic": "culture_authenticity",
+        "count": 1
+      }
+    ]
+  }
+}
